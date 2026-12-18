@@ -1,0 +1,9 @@
+results/
+.Rhistory
+.RData
+.Rproj.user/
+*.dta
+*.sav
+*.rds
+*.Rds
+*.rda
